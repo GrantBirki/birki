@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-24.04
 
     steps:
-      - uses: openai/fence@7cba9082252803421a0e433f29198de6d0063221 # pin@v0.13.1
+      - uses: openai/fence@3adf166ea8ce0825b368ec4344b084f4875458e2 # pin@v0.14.0
         name: fence
         if: runner.environment == 'github-hosted' && runner.os == 'Linux' && runner.arch == 'X64'
 
