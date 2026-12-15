@@ -44,7 +44,7 @@ jobs:
       sha: ${{ steps.branch-deploy.outputs.sha }}
 
     steps:
-      - uses: openai/fence@6782d29c6b53c857e5a19ac0cc890169c4513bdf # pin@v0.15.0
+      - uses: openai/fence@64ad96a236390c25e7d2c37b512a7a0bbeb4a3a0 # pin@v0.16.0
         name: fence
         if: runner.environment == 'github-hosted' && runner.os == 'Linux' && runner.arch == 'X64'
 
@@ -71,7 +71,7 @@ jobs:
       contents: read
 
     steps:
-      - uses: openai/fence@6782d29c6b53c857e5a19ac0cc890169c4513bdf # pin@v0.15.0
+      - uses: openai/fence@64ad96a236390c25e7d2c37b512a7a0bbeb4a3a0 # pin@v0.16.0
         name: fence
         if: runner.environment == 'github-hosted' && runner.os == 'Linux' && runner.arch == 'X64'
         with:
@@ -156,7 +156,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
-      - uses: openai/fence@6782d29c6b53c857e5a19ac0cc890169c4513bdf # pin@v0.15.0
+      - uses: openai/fence@64ad96a236390c25e7d2c37b512a7a0bbeb4a3a0 # pin@v0.16.0
         name: fence
         if: runner.environment == 'github-hosted' && runner.os == 'Linux' && runner.arch == 'X64'
 
@@ -171,7 +171,7 @@ jobs:
     permissions: {}
 
     steps:
-      - uses: openai/fence@6782d29c6b53c857e5a19ac0cc890169c4513bdf # pin@v0.15.0
+      - uses: openai/fence@64ad96a236390c25e7d2c37b512a7a0bbeb4a3a0 # pin@v0.16.0
         name: fence
         if: runner.environment == 'github-hosted' && runner.os == 'Linux' && runner.arch == 'X64'
         with:
@@ -204,7 +204,7 @@ jobs:
       pull-requests: write
 
     steps:
-      - uses: openai/fence@6782d29c6b53c857e5a19ac0cc890169c4513bdf # pin@v0.15.0
+      - uses: openai/fence@64ad96a236390c25e7d2c37b512a7a0bbeb4a3a0 # pin@v0.16.0
         name: fence
         if: runner.environment == 'github-hosted' && runner.os == 'Linux' && runner.arch == 'X64'
 
